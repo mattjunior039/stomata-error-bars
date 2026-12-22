@@ -1,13 +1,18 @@
 # stomata-error-bars
 
-Statistically valid error bars for automated stomatal counts and densities, built on the released files of [StomataBench](https://gummi001.github.io/StomataBench/) (Gummi et al., NeurIPS 2026).
+Software can count stomata (the pores on a leaf) in microscope images, but its counts drift on new species and new microscopes, and nothing tells you by how much. This project works out how many images still have to be counted by hand to get an error bar you can trust.
 
-StomataBench shows that a stomatal detector's benchmark score does not guarantee reliable density estimates on a new species, microscope or lab, and concludes that target-domain calibration remains necessary. This project supplies the calibration step and measures what it buys:
+It is built on the released files of [StomataBench](https://gummi001.github.io/StomataBench/) (Gummi et al., NeurIPS 2026), which showed that a detector's benchmark score does not guarantee reliable densities. No detector is re-run here. Everything comes from StomataBench's per-image table of hand counts and detector counts for 15 fine-tuned detectors.
 
-1. **Per-image count intervals** (conformal prediction), recalibrated on a few hand-counted images from the target species and setting.
-2. **Species-mean density intervals** that combine a few hand counts with detector counts on every image (a regression estimator with jackknife variance).
+What it found, on 18 taxa kept aside until the methods were fixed:
 
-No detector is re-run. Everything is computed from StomataBench's per-image table of hand counts and detector counts for 15 fine-tuned detectors.
+- Error bars tuned where the detector was trained fail elsewhere. For the median detector, intervals meant to hold 90% of the time held for 46% of images from another lab and 37% of images in a multi-source set.
+- Ten hand-counted images from the new setting bring that back to 91%.
+- For a species average, a detector that tracks hand counts closely cuts the hand counting needed for the same precision to about 40%. Only 4 of the 15 detectors do that on another lab's images, and none helps on wheat.
+
+![Confirmation overview](results/confirmation_overview.png)
+
+The two methods are per-image count intervals (conformal prediction, recalibrated on a few hand-counted images) and species-mean density intervals (a regression estimator with jackknife variance that combines a few hand counts with detector counts on every image).
 
 ## Status
 
@@ -22,10 +27,6 @@ Pilot and pre-specified confirmation are complete (21 December 2026). Taxa in th
 | C5 Gain follows sqrt(1 - r^2) | Spearman 0.978 | at least 0.9 |
 
 All five are met. Full accounts: `results/REPORT_pilot.md` and `results/REPORT_confirmation.md`.
-
-![Confirmation overview](results/confirmation_overview.png)
-
-In short: intervals calibrated where the detector was trained fail everywhere else; ten or more hand-counted target images restore coverage; for a species mean, a detector that correlates well with hand counts cuts the hand counting needed for a given precision to about 40%, and only 4 of the 15 detectors do so across labs. On wheat no detector helps.
 
 ## Layout
 
@@ -60,7 +61,7 @@ python cap_check.py stomatabench_neurips_eval                      # writes resu
 - Hand counting is simulated by hiding existing labels and drawing random subsets; in use, the images to hand count must be chosen at random.
 - Two known defects are documented in `results/REPORT_confirmation.md` and left unchanged in the frozen code: very wide per-image intervals when a detector returns almost no boxes, and a width penalty when a detector's count saturates.
 - FRCNN-X101 is capped and should be read as FRCNN-X101 (CAPPED). In the StomataBench table at commit `dda72be` it is the only detector whose count never exceeds 100 in any threshold column, and its validation-selected threshold is 0.003. At that threshold it reports exactly 100 on 3,464 of 8,229 T-GSH images and 619 of 10,715 T-MSWP images (`results/cap_check_x101_by_source.csv`). Its rows are kept as computed.
-- Results are pinned to the StomataBench table at commit `dda72be`. The StomataBench authors have said revised tables (v1.2) are coming with their camera-ready release; nothing here has been re-run on them yet.
+- Results are pinned to the StomataBench table at commit `dda72be`. Nothing here has been re-run on a later version of it.
 
 ## Data and licences
 

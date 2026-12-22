@@ -1,0 +1,55 @@
+analysis,quantity,cells,value,note
+95% level,"per-image coverage, n=20, jackknife+ ratio",390,0.9531518706921043,finite in 390 of 390 cells
+95% level,"per-image coverage, n=20, split",390,0.9532718073896064,finite in 390 of 390 cells
+95% level,"per-image coverage, n=50, jackknife+ ratio",360,0.9613158686489233,finite in 360 of 360 cells
+95% level,"per-image coverage, n=50, split",360,0.9614574610645993,finite in 360 of 360 cells
+95% level,"validation-calibrated coverage, T-GSH, median detector",15,0.4303331492729615,
+95% level,"validation-calibrated coverage, T-MSWP, median detector",15,0.5652802491103203,
+95% level,"species-mean coverage, n=10",300,0.9480833333333334,
+95% level,"median half-width ratio, GDINO-SB, T-MSWP, n=10",17,0.7143624975771715,
+95% level,"median half-width ratio, SAM3-OD, T-MSWP, n=10",17,0.6745444005562736,
+95% level,"median half-width ratio, all detectors, T-MSWP, n=10",255,0.9764995036323325,
+95% level,"species-mean coverage, n=20",270,0.9500925925925927,
+95% level,"median half-width ratio, GDINO-SB, T-MSWP, n=20",15,0.6386400872275426,
+95% level,"median half-width ratio, SAM3-OD, T-MSWP, n=20",15,0.6483438208667378,
+95% level,"median half-width ratio, all detectors, T-MSWP, n=20",225,0.9312960591262351,
+95% level,"species-mean coverage, n=50",180,0.9508194444444444,
+95% level,"median half-width ratio, GDINO-SB, T-MSWP, n=50",9,0.4693498510276676,
+95% level,"median half-width ratio, SAM3-OD, T-MSWP, n=50",9,0.4878291174287262,
+95% level,"median half-width ratio, all detectors, T-MSWP, n=50",135,0.7116258540376292,
+fixed 0.25 threshold,"per-image coverage, n=10, jackknife+ ratio",405,0.9113123458895921,finite in 405 of 405 cells
+fixed 0.25 threshold,"per-image coverage, n=10, split",405,0.9117588961375679,finite in 405 of 405 cells
+fixed 0.25 threshold,"per-image coverage, n=20, jackknife+ ratio",390,0.906590809001591,finite in 390 of 390 cells
+fixed 0.25 threshold,"per-image coverage, n=20, split",390,0.9072586353377967,finite in 390 of 390 cells
+fixed 0.25 threshold,"per-image coverage, n=50, jackknife+ ratio",360,0.9034630769760402,finite in 360 of 360 cells
+fixed 0.25 threshold,"per-image coverage, n=50, split",360,0.9040683002332435,finite in 360 of 360 cells
+fixed 0.25 threshold,"validation-calibrated coverage, T-GSH, median detector",15,0.5464752438799927,
+fixed 0.25 threshold,"validation-calibrated coverage, T-MSWP, median detector",15,0.6182161921708185,
+fixed 0.25 threshold,"species-mean coverage, n=10",300,0.9022333333333333,
+fixed 0.25 threshold,"median half-width ratio, GDINO-SB, T-MSWP, n=10",17,0.7490655959433088,
+fixed 0.25 threshold,"median half-width ratio, SAM3-OD, T-MSWP, n=10",17,0.6658623713641804,
+fixed 0.25 threshold,"median half-width ratio, all detectors, T-MSWP, n=10",255,0.9281064276496285,
+fixed 0.25 threshold,"species-mean coverage, n=20",270,0.9023518518518518,
+fixed 0.25 threshold,"median half-width ratio, GDINO-SB, T-MSWP, n=20",15,0.6691770257445113,
+fixed 0.25 threshold,"median half-width ratio, SAM3-OD, T-MSWP, n=20",15,0.6574526323921572,
+fixed 0.25 threshold,"median half-width ratio, all detectors, T-MSWP, n=20",225,0.8662793587518884,
+fixed 0.25 threshold,"species-mean coverage, n=50",180,0.9001527777777779,
+fixed 0.25 threshold,"median half-width ratio, GDINO-SB, T-MSWP, n=50",9,0.47232457444737175,
+fixed 0.25 threshold,"median half-width ratio, SAM3-OD, T-MSWP, n=50",9,0.4835841636113885,
+fixed 0.25 threshold,"median half-width ratio, all detectors, T-MSWP, n=50",135,0.6790316866766324,
+n = 5,"species-mean coverage, n=5",300,0.9092250000000002,
+n = 5,"median half-width ratio, GDINO-SB, T-MSWP, n=5",17,1.0151439992638036,
+n = 5,"median half-width ratio, SAM3-OD, T-MSWP, n=5",17,0.952586212345838,
+n = 5,"median half-width ratio, all detectors, T-MSWP, n=5",255,1.3652997574453472,
+"main (90%, validation threshold)","species-mean coverage, n=10",300,0.9036833333333332,
+"main (90%, validation threshold)","median half-width ratio, GDINO-SB, T-MSWP, n=10",17,0.6892239549983412,
+"main (90%, validation threshold)","median half-width ratio, SAM3-OD, T-MSWP, n=10",17,0.6710458949674866,
+"main (90%, validation threshold)","median half-width ratio, all detectors, T-MSWP, n=10",255,0.9710521509151667,
+"main (90%, validation threshold)","species-mean coverage, n=20",270,0.9031203703703705,
+"main (90%, validation threshold)","median half-width ratio, GDINO-SB, T-MSWP, n=20",15,0.6259704644504129,
+"main (90%, validation threshold)","median half-width ratio, SAM3-OD, T-MSWP, n=20",15,0.6463824515294927,
+"main (90%, validation threshold)","median half-width ratio, all detectors, T-MSWP, n=20",225,0.9277899064790474,
+"main (90%, validation threshold)","species-mean coverage, n=50",180,0.8994305555555554,
+"main (90%, validation threshold)","median half-width ratio, GDINO-SB, T-MSWP, n=50",9,0.46898336973197163,
+"main (90%, validation threshold)","median half-width ratio, SAM3-OD, T-MSWP, n=50",9,0.48691461659407137,
+"main (90%, validation threshold)","median half-width ratio, all detectors, T-MSWP, n=50",135,0.7128757729503384,

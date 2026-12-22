@@ -1,0 +1,14 @@
+id,quantity,value,rule,passed
+C1,"median-detector coverage, T-MSWP",0.45963078291814946,< 0.85,True
+C1,"median-detector coverage, T-GSH",0.3679366832321001,< 0.85,True
+C2,"pooled coverage, n=10 split",0.9099271884629005,0.88 to 0.93,True
+C2,"pooled coverage, n=20 jackknife+",0.9075027447178199,0.88 to 0.93,True
+C3,"pooled coverage, n=10",0.9036833333333332,0.87 to 0.93,True
+C3,"coverage in T-GSH, n=10",0.8994444444444445,>= 0.87,True
+C3,"coverage in T-MSWP, n=10",0.9044313725490196,>= 0.87,True
+C3,"pooled coverage, n=20",0.9031203703703705,0.87 to 0.93,True
+C3,"coverage in T-GSH, n=20",0.8991111111111111,>= 0.87,True
+C3,"coverage in T-MSWP, n=20",0.9039222222222222,>= 0.87,True
+C4,"median half-width ratio, GDINO-SB, T-MSWP",0.6259704644504129,<= 0.85,True
+C4,"median half-width ratio, SAM3-OD, T-MSWP",0.6463824515294927,<= 0.85,True
+C5,"Spearman, ratio vs sqrt(1-r^2)",0.9779676904575737,>= 0.9,True

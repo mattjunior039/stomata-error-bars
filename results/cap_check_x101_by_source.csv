@@ -1,0 +1,107 @@
+dataset,scientific_name,source_subset,calibration_group,images,hand_count_median,detector_count_median,at_100_model_specific,at_100_fixed_0p25,share_at_100_model_specific
+OD-Valid,Actinidia arguta,T-MAWP,OD-Valid,37,39.0,39.0,0,0,0.0
+OD-Valid,Malus hupehensis,T-MAWP,OD-Valid,41,79.0,69.0,1,0,0.0244
+OD-Valid,Malus spontanea,T-MAWP,OD-Valid,40,75.5,73.5,0,0,0.0
+OD-Valid,Malus toringoides,T-MAWP,OD-Valid,9,75.0,76.0,0,0,0.0
+OD-Valid,Vitis vinifera,T-MAWP,OD-Valid,11,32.0,40.0,0,0,0.0
+T-DCWP,Acer rubrum,T-DCWP,T-DCWP,3,39.0,100.0,3,1,1.0
+T-DCWP,Aesculus parviflora,T-DCWP,T-DCWP,3,53.0,100.0,3,0,1.0
+T-DCWP,Amelanchier stolonifera,T-DCWP,T-DCWP,3,11.0,100.0,3,0,1.0
+T-DCWP,Aronia arbutifolia,T-DCWP,T-DCWP,3,31.0,100.0,2,0,0.6667
+T-DCWP,Betula nigra,T-DCWP,T-DCWP,3,13.0,100.0,2,0,0.6667
+T-DCWP,Betula papyrifera,T-DCWP,T-DCWP,3,9.0,100.0,2,0,0.6667
+T-DCWP,Camellia oleifera,T-DCWP,T-DCWP,3,10.0,30.0,0,0,0.0
+T-DCWP,Carpinus caroliniana,T-DCWP,T-DCWP,3,39.0,46.0,0,0,0.0
+T-DCWP,Carya glabra,T-DCWP,T-DCWP,3,29.0,55.0,0,0,0.0
+T-DCWP,Cornus alba,T-DCWP,T-DCWP,3,17.0,100.0,3,1,1.0
+T-DCWP,Crataegus viridis,T-DCWP,T-DCWP,2,19.5,100.0,2,0,1.0
+T-DCWP,Edgeworthia chrysantha,T-DCWP,T-DCWP,3,12.0,75.0,0,0,0.0
+T-DCWP,Euonymus americanus,T-DCWP,T-DCWP,3,21.0,36.0,0,0,0.0
+T-DCWP,Fatsia japonica,T-DCWP,T-DCWP,3,15.0,100.0,2,0,0.6667
+T-DCWP,Fothergilla major,T-DCWP,T-DCWP,3,14.0,54.0,0,0,0.0
+T-DCWP,Fraxinus pennsylvanica,T-DCWP,T-DCWP,3,14.0,100.0,3,0,1.0
+T-DCWP,Hibiscus clayi,T-DCWP,T-DCWP,3,12.0,78.0,0,0,0.0
+T-DCWP,Ilex cornuta,T-DCWP,T-DCWP,3,30.0,72.0,0,0,0.0
+T-DCWP,Itea virginica,T-DCWP,T-DCWP,3,24.0,40.0,0,0,0.0
+T-DCWP,Kalmia latifolia,T-DCWP,T-DCWP,3,14.0,100.0,2,0,0.6667
+T-DCWP,Lindera benzoin,T-DCWP,T-DCWP,3,23.0,76.0,0,0,0.0
+T-DCWP,Magnolia virginiana,T-DCWP,T-DCWP,3,51.0,74.0,0,0,0.0
+T-DCWP,Morella cerifera,T-DCWP,T-DCWP,3,37.0,47.0,0,0,0.0
+T-DCWP,Moringa oleifera,T-DCWP,T-DCWP,3,17.0,40.0,0,0,0.0
+T-DCWP,Olea europaea,T-DCWP,T-DCWP,3,28.0,70.0,0,0,0.0
+T-DCWP,Passiflora coriacea,T-DCWP,T-DCWP,5,22.0,39.0,2,0,0.4
+T-DCWP,Persea borbonia,T-DCWP,T-DCWP,3,49.0,100.0,3,0,1.0
+T-DCWP,Prunus lasiocarpa,T-DCWP,T-DCWP,3,13.0,73.0,0,0,0.0
+T-DCWP,Quercus rubra,T-DCWP,T-DCWP,3,30.0,34.0,0,0,0.0
+T-DCWP,Sassafras albidum,T-DCWP,T-DCWP,3,38.0,87.0,0,0,0.0
+T-DCWP,Sideroxylon lycioides,T-DCWP,T-DCWP,3,30.0,47.0,0,0,0.0
+T-DCWP,Stephanotis floribunda,T-DCWP,T-DCWP,5,21.0,100.0,3,0,0.6
+T-DCWP,Stewartia malacodendron,T-DCWP,T-DCWP,2,6.0,100.0,2,0,1.0
+T-DCWP,Viburnum acerifolium,T-DCWP,T-DCWP,3,12.0,64.0,0,0,0.0
+T-DCWP,Viburnum dentatum,T-DCWP,T-DCWP,3,19.0,100.0,2,0,0.6667
+T-DCWP,Viburnum nudum,T-DCWP,T-DCWP,3,8.0,58.0,0,0,0.0
+T-DCWP,Viburnum prunifolium,T-DCWP,T-DCWP,3,16.0,43.0,0,0,0.0
+T-DCWP,Zanthoxylum americanum,T-DCWP,T-DCWP,3,16.0,73.0,0,0,0.0
+T-DCWP,Zanthoxylum simulans,T-DCWP,T-DCWP,3,7.0,66.0,0,0,0.0
+T-GSH,Elaeis guineensis,Elaeis guineensis,none,321,39.0,26.0,15,0,0.0467
+T-GSH,Glycine max,labelstomata_bean,none,600,50.0,86.0,216,0,0.36
+T-GSH,Hordeum vulgare,200_scalebar,barley_labelstoma,461,14.0,18.0,0,0,0.0
+T-GSH,Hordeum vulgare,500_sclaebar,barley_labelstoma,139,69.0,50.0,0,0,0.0
+T-GSH,Oryza glaberrima,cowling_oryza,none,253,33.0,100.0,162,0,0.6403
+T-GSH,Phaseolus vulgaris,labelstomata_commonBean,none,600,25.5,86.0,155,0,0.2583
+T-GSH,Populus balsamifera,Populus balsamifera,poplar_gibbs_fetter,113,38.0,70.0,6,0,0.0531
+T-GSH,Triticum aestivum,wheat_gibbs,wheat_gibbs,349,5.0,27.0,16,0,0.0458
+T-GSH,Triticum aestivum,wheat_stomata_tracker,none,2161,20.0,100.0,1387,0,0.6418
+T-GSH,Triticum spp.,toda_triticum,none,732,64.0,25.0,22,14,0.0301
+T-GSH,Zea mays,Zea mays Proscope,maize_proscope,2000,21.0,100.0,1409,0,0.7045
+T-GSH,Zea mays,Zea mays Tipscope,maize_tipscope_excluded,500,157.5,86.5,76,0,0.152
+T-MAWP,Actinidia coriacea,T-MAWP,T-MAWP,37,27.0,36.0,0,0,0.0
+T-MAWP,Amelanchier sanguinea,T-MAWP,T-MAWP,32,39.0,59.0,0,0,0.0
+T-MAWP,Fagus crenata,T-MAWP,T-MAWP,17,82.0,77.0,0,0,0.0
+T-MAWP,Malus domestica,T-MAWP,T-MAWP,45,33.0,46.0,0,0,0.0
+T-MAWP,Populus tremula,T-MAWP,T-MAWP,40,16.0,66.5,1,0,0.025
+T-MAWP,Populus tremuloides,T-MAWP,T-MAWP,23,24.0,51.0,0,0,0.0
+T-MAWP,Populus trichocarpa,T-MAWP,T-MAWP,40,25.5,47.5,0,0,0.0
+T-MAWP,Prunus Tai-Haku,T-MAWP,T-MAWP,47,34.0,43.0,0,0,0.0
+T-MAWP,Prunus maritima,T-MAWP,T-MAWP,12,95.5,100.0,10,4,0.8333
+T-MAWP,Prunus sargentii,T-MAWP,T-MAWP,18,51.0,68.0,0,0,0.0
+T-MAWP,Prunus subhirtella,T-MAWP,T-MAWP,20,94.0,92.5,5,0,0.25
+T-MAWP,Rhododendron Roseum Superbum,T-MAWP,T-MAWP,32,36.0,51.0,0,0,0.0
+T-MAWP,Rosa Radtkopink,T-MAWP,T-MAWP,12,18.0,25.5,0,0,0.0
+T-MAWP,Rosa centifolia,T-MAWP,T-MAWP,10,28.5,38.5,0,0,0.0
+T-MAWP,Rosa chuckles,T-MAWP,T-MAWP,29,32.0,37.0,0,0,0.0
+T-MAWP,Vitis empire,T-MAWP,T-MAWP,9,22.0,35.0,0,0,0.0
+T-MAWP,Vitis riparia,T-MAWP,T-MAWP,33,37.0,48.0,0,0,0.0
+T-MSWP,Acer rubrum L.,T-MSWP,tmswp_X400_2048,100,17.0,16.0,0,0,0.0
+T-MSWP,Carya ovata (Mill.) K. Koch,T-MSWP,tmswp_X200_1024,20,55.0,64.0,0,0,0.0
+T-MSWP,Carya ovata (Mill.) K. Koch,T-MSWP,tmswp_X400_1024,71,15.0,43.0,0,0,0.0
+T-MSWP,Dirca palustris L.,T-MSWP,tmswp_X400_2048,130,21.0,55.0,0,0,0.0
+T-MSWP,Fraxinus caroliniana Miller,T-MSWP,tmswp_X400_2048,200,16.0,19.0,0,0,0.0
+T-MSWP,Ilex opaca Aiton,T-MSWP,tmswp_X200_2048,100,38.0,56.0,0,0,0.0
+T-MSWP,Nyssa sylvatica Marshall,T-MSWP,tmswp_X400_2048,50,10.0,11.5,0,0,0.0
+T-MSWP,Populus L.,T-MSWP,tmswp_X200_2048,3068,30.0,54.0,225,0,0.0733
+T-MSWP,Quercus michauxii Nutt.,T-MSWP,tmswp_X200_1024,10,115.5,91.5,0,0,0.0
+T-MSWP,Quercus michauxii Nutt.,T-MSWP,tmswp_X400_1024,119,28.0,48.0,0,0,0.0
+T-MSWP,Quercus nigra L.,T-MSWP,tmswp_X200_1024,30,65.0,57.5,1,1,0.0333
+T-MSWP,Quercus nigra L.,T-MSWP,tmswp_X400_1024,623,22.0,25.0,0,0,0.0
+T-MSWP,Quercus pagoda Raf.,T-MSWP,tmswp_X200_1024,138,75.0,75.0,13,0,0.0942
+T-MSWP,Quercus pagoda Raf.,T-MSWP,tmswp_X200_2048,1,95.0,100.0,1,0,1.0
+T-MSWP,Quercus pagoda Raf.,T-MSWP,tmswp_X400_1024,147,28.0,43.0,0,0,0.0
+T-MSWP,Quercus phellos L.,T-MSWP,tmswp_X200_1024,283,94.0,77.0,0,0,0.0
+T-MSWP,Quercus phellos L.,T-MSWP,tmswp_X200_2048,2,84.5,69.5,0,0,0.0
+T-MSWP,Quercus phellos L.,T-MSWP,tmswp_X400_1024,283,27.0,38.0,0,0,0.0
+T-MSWP,Quercus shumardii Buckley,T-MSWP,tmswp_X100_excluded,264,108.0,79.5,41,38,0.1553
+T-MSWP,Quercus shumardii Buckley,T-MSWP,tmswp_X200_1024,689,103.0,80.0,117,70,0.1698
+T-MSWP,Quercus shumardii Buckley,T-MSWP,tmswp_X200_2048,1,95.0,75.0,0,0,0.0
+T-MSWP,Quercus shumardii Buckley,T-MSWP,tmswp_X400_1024,658,32.0,39.0,0,0,0.0
+T-MSWP,Quercus stellata Wangenh.,T-MSWP,tmswp_X400_2048,196,40.0,41.0,0,0,0.0
+T-MSWP,Quercus texana Buckley,T-MSWP,tmswp_X100_excluded,541,97.0,72.0,49,40,0.0906
+T-MSWP,Quercus texana Buckley,T-MSWP,tmswp_X200_1024,1265,94.0,74.0,162,149,0.1281
+T-MSWP,Quercus texana Buckley,T-MSWP,tmswp_X400_1024,1166,29.0,38.0,3,0,0.0026
+T-MSWP,Quercus texana Buckley,T-MSWP,tmswp_X400_2048,3,19.0,65.0,0,0,0.0
+T-MSWP,Salix L.,T-MSWP,tmswp_X400_2048,82,14.0,36.5,0,0,0.0
+T-MSWP,Ulmus alata Michx.,T-MSWP,tmswp_X200_1024,55,76.0,60.0,0,0,0.0
+T-MSWP,Ulmus alata Michx.,T-MSWP,tmswp_X400_1024,150,22.0,47.0,0,0,0.0
+T-MSWP,Ulmus americana Planch,T-MSWP,tmswp_X200_1024,78,34.0,56.5,0,0,0.0
+T-MSWP,Ulmus americana Planch,T-MSWP,tmswp_X400_1024,107,12.0,57.0,7,0,0.0654
+T-MSWP,Vaccinium stamineum Linneaus,T-MSWP,tmswp_X400_2048,85,13.0,22.0,0,0,0.0

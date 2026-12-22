@@ -14,5 +14,6 @@ Read `README.md`, then `PROTOCOL_v1.md`, then `results/REPORT_confirmation.md`.
 
 - Guards for the two defects listed in the confirmation report (exploratory).
 - A second trait family (root aerenchyma from the RADIX release) as a replication.
-- Contact with the StomataBench authors.
+- Re-run on StomataBench's revised tables (v1.2) once the camera-ready release is out, and report what moved against the tables pinned to commit `dda72be`.
+- Label FRCNN-X101 as FRCNN-X101 (CAPPED) in tables and figures at that re-run.
 - Choice of licence.

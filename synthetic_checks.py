@@ -4,10 +4,14 @@
 Run before trusting any result:  python synthetic_checks.py
 Exits non-zero if a coverage check fails.
 """
+import pathlib
+import sys
+
 import numpy as np
 import pandas as pd
 
-from sbuq import cp_jackknife_ratio, cp_signed, cp_split, mean_classical, mean_pp_jack
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # find sbuq.py beside this script, also under PYTHONSAFEPATH
+from sbuq import cp_jackknife_ratio, cp_signed, cp_split, mean_classical, mean_pp_jack  # noqa: E402
 
 ALPHA = 0.10
 rng = np.random.default_rng(20261221)

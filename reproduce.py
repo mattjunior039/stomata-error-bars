@@ -18,7 +18,8 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from sbuq import cp_jackknife_ratio, cp_signed, cp_split, prepare, run_means, run_per_image
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))  # find sbuq.py beside this script, also under PYTHONSAFEPATH
+from sbuq import cp_jackknife_ratio, cp_signed, cp_split, prepare, run_means, run_per_image  # noqa: E402
 
 SALT = "stomata-uq-split-v1"
 SPLIT_SHA256 = "7c3baf4332e8a75da2e980f654a0284f85ad6743a42de43b9c906a8458d36c1c"

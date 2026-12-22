@@ -32,10 +32,12 @@ In short: intervals calibrated where the detector was trained fail everywhere el
 | Path | Contents |
 |---|---|
 | `PROTOCOL_v1.md` | Frozen protocol: split, fixed choices, criteria C1 to C5 |
+| `FORMULAE.md` | Every estimator and criterion written out as the code computes it |
 | `sbuq.py` | Estimators and simulation harness, frozen for protocol v1 |
 | `reproduce.py` | Regenerates every table from the StomataBench table and checks it against `results/` |
 | `synthetic_checks.py` | Coverage checks of the estimators on synthetic data with known truth |
 | `figures.py` | Draws both overview figures from the result tables |
+| `cap_check.py` | Descriptive check of the 100-detection cap on FRCNN-X101 |
 | `results/` | Split, result tables, reports, figures, and the log written when the locked rows were opened |
 
 ## Reproduce
@@ -46,6 +48,7 @@ pip install -r requirements.txt
 python synthetic_checks.py
 python reproduce.py stomatabench_neurips_eval --check results      # about one minute; ends with REPRODUCED
 python figures.py
+python cap_check.py stomatabench_neurips_eval                      # writes results/cap_check_*.csv
 ```
 
 `reproduce.py` rebuilds the split (SHA-256 `7c3baf43…`), the pilot tables, the confirmation tables and the sensitivity table, and compares each with the committed copy.
@@ -56,6 +59,8 @@ python figures.py
 - The two primary detectors were chosen on development species from the same sources, so the confirmation tests new species, not a new laboratory.
 - Hand counting is simulated by hiding existing labels and drawing random subsets; in use, the images to hand count must be chosen at random.
 - Two known defects are documented in `results/REPORT_confirmation.md` and left unchanged in the frozen code: very wide per-image intervals when a detector returns almost no boxes, and a width penalty when a detector's count saturates.
+- FRCNN-X101 is capped and should be read as FRCNN-X101 (CAPPED). In the StomataBench table at commit `dda72be` it is the only detector whose count never exceeds 100 in any threshold column, and its validation-selected threshold is 0.003. At that threshold it reports exactly 100 on 3,464 of 8,229 T-GSH images and 619 of 10,715 T-MSWP images (`results/cap_check_x101_by_source.csv`). Its rows are kept as computed.
+- Results are pinned to the StomataBench table at commit `dda72be`. The StomataBench authors have said revised tables (v1.2) are coming with their camera-ready release; nothing here has been re-run on them yet.
 
 ## Data and licences
 

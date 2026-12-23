@@ -121,6 +121,8 @@ Variance by delete-one jackknife, refitting the slope each time:
 
 The detector's own bias cancels: if the detector over- or under-counts, lambda and the hand-counted images correct for it. The detector only has to move with the hand counts.
 
+This is the textbook regression estimator (Cochran 1977). It has the same form as the PPI++ estimator for a mean as written in Li et al. 2026, Algorithm 1: their coefficient is N/(n + N) times the slope, and Fbar - fbar_n equals N/(n + N) times the gap between the unlabelled and labelled means. The one difference is that they estimate the detector's variance from all images and this code from the hand-counted ones. The difference estimator above is the original prediction-powered estimator (Angelopoulos et al. 2023, Algorithm S1) with lambda fixed at 1.
+
 ### How coverage and gain are measured [run_means]
 
 Images with a physical scale only (`has_density`). For each unit, detector and n in {10, 20, 50} with n <= M/2: 400 random draws of n images (seed 13).
@@ -144,6 +146,8 @@ The "adaptive" columns take whichever interval is narrower in each draw. That ru
 
 On the locked units at n = 20 the ratio sits a median 6% above sqrt(1 - r^2), with Spearman correlation 0.978.
 
+The law itself is not new. For the mean of the M images at hand it is the large-sample variance of the regression estimator (Cochran 1977). Li et al. 2026, equation 3, give the version for the mean of a wider population, where the variance ratio is 1 - R^2 N/(n + N). What is tested here is how well it holds with 10 to 50 hand counts.
+
 ## 3. Split and pass criteria
 
 Taxa of T-MSWP and T-GSH are ordered by SHA-256 of `stomata-uq-split-v1|dataset|taxon`. The first ceil(k/3) of a dataset's k taxa are development and the rest are locked [make_split in `reproduce.py`].
@@ -166,3 +170,5 @@ A cell is one unit and one detector. On locked units [criteria in `reproduce.py`
 - Barber RF, Candès EJ, Ramdas A, Tibshirani RJ. Predictive inference with the jackknife+. Annals of Statistics 49(1), 2021. https://doi.org/10.1214/20-AOS1965
 - Cochran WG. Sampling Techniques, 3rd edition. Wiley, 1977. (regression estimator, finite-population correction)
 - Angelopoulos AN, Bates S, Fannjiang C, Jordan MI, Zrnic T. Prediction-powered inference. Science 382, 2023. https://doi.org/10.1126/science.adi6000
+- Angelopoulos AN, Duchi JC, Zrnic T. PPI++: Efficient prediction-powered inference. arXiv:2311.01453, 2023. https://arxiv.org/abs/2311.01453
+- Li HH, Irgau M, Janmohamed N, Rieckmann KS, Lobell DB. Scalable vision-guided crop yield estimation. AAAI-26, 2026. https://doi.org/10.1609/aaai.v40i1.37026 (the same estimator family for zone-average crop yield)

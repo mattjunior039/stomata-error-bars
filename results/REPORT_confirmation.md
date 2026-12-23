@@ -4,6 +4,8 @@ Protocol v1 (SHA-256 `7c122660bb657da9…`), code `sbuq.py` (SHA-256 `c3a7e4bdb4
 
 **Result: all five criteria are met (13 of 13 checks).**
 
+Note added 22 December 2026, after an audit: C2 and C5 hold for any data, so they check the code and not the biology. The evidence is in C1, C3 and C4. See Limits in the README.
+
 | ID | Quantity | Value | Rule | Outcome |
 |---|---|---|---|---|
 | C1 | median-detector coverage, T-MSWP | 0.460 | < 0.85 | met |

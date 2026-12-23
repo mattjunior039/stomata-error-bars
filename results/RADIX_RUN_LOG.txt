@@ -1,0 +1,9 @@
+RADIX replication, protocol v1. Table first analysed 2026-12-22T18:17:13Z.
+RADIX repository commit 4190143fe15daa04138075838e7c9deb17d825be
+table sha256 eebe96c2c39faa79483048acb1ef9af08555d92923d2fb0b0ebfffd5c0f5512f
+PROTOCOL_radix_v1.md sha256 bd80039bb316ef0d84643cc0e17d0b345e7abe48e0d5b8cfd0a7f03e9489b5be
+replicate_radix.py sha256 72ebae6f5c6a672981cdb32c7c9e453b0ec0a855ea47c9888b6af6b059ede2e0
+sbuq.py sha256 c3a7e4bdb406b8e0ee37b1b59080988ca4e0aff3e928caacdd3f3baa12df4d50
+sbuq_guards.py sha256 911fd1f4dfc450d1dad02f1bb8816a4739877d4f7a5061f1fa885d26f8145ecb
+Before this run only the table's column names, rows per species and missing-value counts had been read.
+Seeds: means 201, per_image 202, means_95 203, per_image_95 204, means_n5 205

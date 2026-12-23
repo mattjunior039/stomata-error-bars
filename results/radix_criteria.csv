@@ -1,0 +1,10 @@
+id,quantity,value,rule,passed
+R1,"mean coverage of species-mean intervals, n=10",0.8809210526315788,0.87 to 0.93,True
+R1,"mean coverage of species-mean intervals, n=20",0.8322500000000002,0.87 to 0.93,False
+R2,"median half-width ratio over cells, n=10",0.0501851173222926,<= 0.85,True
+R3,"median observed / predicted half-width ratio, n=10",1.02880836050999,0.90 to 1.25,True
+R3,"share of cells within a factor 1.5 of the prediction, n=10",1.0,>= 0.90,True
+R4,"mean coverage with the leverage guard, n=10",0.8831578947368421,0.87 to 0.93,True
+R4,"cells turned off although the prediction was helping, n=10",4.0,= 0,False
+R5,"mean per-sample coverage, calibrated on n=10 of the same species",0.907162261830315,0.88 to 0.93,True
+R5,"mean per-sample coverage, calibrated on n=20 of the same species",0.9003117001259416,0.88 to 0.93,True

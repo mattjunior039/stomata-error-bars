@@ -3,3 +3,7 @@ __pycache__/
 regenerated/
 .ipynb_checkpoints/
 .DS_Store
+# per-cell tables of the exploratory runs; explore_guards.py and explore_design.py rebuild them
+results/explore_guards_per_image.csv
+results/explore_guards_means.csv
+results/explore_design_means.csv

@@ -1,0 +1,8 @@
+analysis,quantity,cells,value
+95% level,"mean coverage of species-mean intervals, n=10",19,0.9211842105263157
+95% level,"median half-width ratio, n=10",19,0.05066940255601209
+95% level,"mean coverage of species-mean intervals, n=20",10,0.90025
+95% level,"median half-width ratio, n=20",10,0.0692018662917473
+n = 5,"mean coverage of species-mean intervals, n=5",19,0.8815789473684212
+n = 5,"median half-width ratio, n=5",19,0.07075935333412531
+95% level,"mean per-sample coverage, n=20 of the same species",19,0.9570403828453364
